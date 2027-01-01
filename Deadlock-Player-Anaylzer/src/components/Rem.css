@@ -1,0 +1,42 @@
+.rem {
+  position: fixed;
+  z-index: 10;
+  top: 24px;
+  right: 24px;
+  width: 72px;
+  height: 72px;
+  padding: 3px;
+  overflow: hidden;
+  border: 1px solid rgb(0 0 0 / 35%);
+  border-radius: 50%;
+  background: #141921;
+  box-shadow: 0 8px 28px rgb(0 0 0 / 35%);
+  cursor: pointer;
+}
+
+.rem:hover {
+  transform: translateY(-2px);
+}
+
+.rem:focus-visible {
+}
+
+.rem img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 25%;
+  transform: scale(2.2);
+  transform-origin: 42% 25%;
+}
+
+@media (max-width: 520px) {
+  .rem {
+    top: 16px;
+    right: 16px;
+    width: 56px;
+    height: 56px;
+  }
+}
