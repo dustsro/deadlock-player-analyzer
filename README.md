@@ -1,1 +1,1 @@
-# deadlock-player-anaylzer
+# deadlock-player-analyzer
